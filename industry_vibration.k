@@ -1,7 +1,7 @@
 namespace industry_vibration;
 
 import std;
-import .internal.core;
+import .internal.industry_vibration_core;
 
 struct BandStats {
     ok:       bool = false,
@@ -28,5 +28,5 @@ fn band_energy(amps: const i64[:], lo_bin: i64, hi_bin: i64) -> BandStats {
         let a = if amps[i] < 0 { -amps[i] } else { amps[i] };
         if a > peak_v { peak_v = a; peak_i = i; }
     }
-    return BandStats { ok: true, rc: 0, energy: energy, peak_bin: peak_i, severity: core::severity_level(energy) };
+    return BandStats { ok: true, rc: 0, energy: energy, peak_bin: peak_i, severity: industry_vibration_core::severity_level(energy) };
 }

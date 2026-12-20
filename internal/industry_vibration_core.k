@@ -1,4 +1,4 @@
-namespace core;
+namespace industry_vibration_core;
 
 import std;
 
