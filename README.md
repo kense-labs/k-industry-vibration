@@ -1,6 +1,6 @@
 # k-industry-vibration
 
-K1856 · 振动频带统计 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1856 · 振动频带统计 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 旋转机械振动频带能量统计，计算频段 [lo_bin, hi_bin] 内幅值平方和与峰值频点，按阈值标记告警等级并拒绝越界频段。
 
@@ -11,7 +11,7 @@ K1856 · 振动频带统计 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import industry_vibration;`：
 
 ```sh
-k add kense-labs/k-industry-vibration --version "^0.1.0"
+k add kense-labs/k-industry-vibration --version "^0.1.1"
 k lock
 k audit
 ```
