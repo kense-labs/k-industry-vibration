@@ -9,5 +9,9 @@ fn main() {
     let bad = industry_vibration::band_energy(amps[..], 3, 2);
     assert(!bad.ok && bad.rc == 1);
     assert(industry_vibration::vibration_diagnostic(bad.rc) == "invalid_frequency_band_bounds");
+
+    let low = industry_vibration::band_energy(amps[..], 0, 0);
+    assert(low.ok && low.energy == 4 && low.severity == 0);
+    assert(industry_vibration::vibration_diagnostic(0) == "ok");
     print("E2E OK");
 }
