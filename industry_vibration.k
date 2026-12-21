@@ -11,12 +11,12 @@ struct BandStats {
     severity: i64  = 0,
 }
 
-fn vibration_diagnostic(rc: i64) -> const u8[:] {
+inline fn vibration_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     return "invalid_frequency_band_bounds";
 }
 
-fn band_energy(amps: const i64[:], lo_bin: i64, hi_bin: i64) -> BandStats {
+inline fn band_energy(amps: const i64[:], lo_bin: i64, hi_bin: i64) -> BandStats {
     if amps.len == 0 || lo_bin < 0 || hi_bin < lo_bin || hi_bin >= amps.len {
         return BandStats { ok: false, rc: 1, .. };
     }
